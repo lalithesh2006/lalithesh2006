@@ -102,14 +102,3 @@
 | **Robotics & Simulation** | `ROS 2` · `CoppeliaSim` · `NVIDIA Isaac Sim` · `Blender Python API` |
 
 </div>
-
----
-
-### 📊 REAL-TIME METRICS & IMPACT
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lalithesh2006&show_icons=true&hide_border=true&bg_color=0d1117&title_color=C9A227&icon_color=C9A227&text_color=c9d1d9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalithesh2006&layout=compact&hide_border=true&bg_color=0d1117&title_color=C9A227&text_color=c9d1d9" />
-</div>
-
-<br/>
